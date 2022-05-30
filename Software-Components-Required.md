@@ -15,7 +15,7 @@ The OUP is written in JAVA and hence requires experience with working with JAVA 
 
 7. [Postgres Driver](https://jdbc.postgresql.org/download/postgresql-42.2.5.jar)
 
-8. Texteditor
+8. Texteditor like [Notepad++](https://notepad-plus-plus.org/downloads/)
 
 9. Java IDE like [NetBeans](https://netbeans.apache.org/download/index.html) or [Intellij](https://www.jetbrains.com/idea/download/#section=windows)
 
