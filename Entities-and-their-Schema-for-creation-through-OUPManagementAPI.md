@@ -184,9 +184,10 @@ GET Request: https://localhost:4443/UrbanPulseData/historic/sensordata?sid=57535
 
 Use SID created for the Sensor
 
-GET Request: https://localhost:4443/UrbanPulseData/historic/sensordata?eventtypeName=tomTomIncidentDataEventType&since=2022-05-17T05:24:47.362Z&until=2022-05-18T10:24:47.362Z
+GET Request: https://localhost:4443/UrbanPulseData/historic/sensordata?eventtypeName=sampleEventType&since=2022-05-17T05:24:47.362Z&until=2022-05-18T10:24:47.362Z
 
 Use the eventname created
 
-GET Request: https://localhost:4443/UrbanPulseData/historic/sensordata?eventtypeName=254255&since=2022-05-17T05:24:47.362Z&until=2022-05-18T10:24:47.362Z
+GET Request: https://localhost:4443/UrbanPulseData/historic/sensordata?eventtype=254255&since=2022-05-17T05:24:47.362Z&until=2022-05-18T10:24:47.362Z
+
 Use the ID of the Event Created 
