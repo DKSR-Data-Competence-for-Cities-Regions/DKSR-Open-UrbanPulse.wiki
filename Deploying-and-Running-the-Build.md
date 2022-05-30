@@ -55,13 +55,13 @@ To avoid conflicts between library versions (e.g. Hazelcast).
 
 **java -Dvertx.hazelcast.config=..\default-cluster.xml -jar target\http-inbound-module-11.0.13-SNAPSHOT.jar -conf config.json --cluster -SMinClusterSize=3**
 	
-**java -Dvertx.hazelcast.config=..\default-cluster.xml -jar target\event-processor-module-11.0.13-SNAPSHOT.jar -conf config.json --cluster -SMinClusterSize=3	**
+**java -Dvertx.hazelcast.config=..\default-cluster.xml -jar target\event-processor-module-11.0.13-SNAPSHOT.jar -conf config.json --cluster -SMinClusterSize=3**
 
 **java -Dvertx.hazelcast.config=..\default-cluster.xml -jar target\outbound-module-11.0.13-SNAPSHOT.jar -conf config.json --cluster -SMinClusterSize=3**
 
 **java -Dvertx.hazelcast.config=..\default-cluster.xml -jar target\persistence-module-v3-11.0.13-SNAPSHOT.jar -conf config.json --cluster -SMinClusterSize=3**
 
-Example as screenshot > 
+Example as screenshot : 
 
 ![image](https://user-images.githubusercontent.com/102675978/171004533-e28ff9ae-8f72-4c74-943e-bfad2bacea2c.png)
 
