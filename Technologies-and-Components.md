@@ -3,9 +3,9 @@ The core components of OUP are developed in JAVA using the [JEE7](https://docs.o
 ![VertX and OUP](https://github.com/DKSR-Data-Competence-for-Cities-Regions/Pictures-Repo/blob/975db2c1e0e6a42ac7b14f4bfa76ba571d8dc9a2/vertx_picture.png)
 
 ## UrbanPulse Management
-The management modules are deployed on Payara application servers while the modules involved in the event processing are operating in a Vert.X cluster. Each of the UrbanPulse modules acts as a so-called micro service which offers its functionality to the other modules. The interaction between the modules is realized by a message bus system that allows asynchronous communication. This approach enables to scale the platform over multiple instances depending on the required resources.
+The management modules are deployed on Payara application servers while the modules involved in the event processing are operating in a Vert.X cluster. Each of the UrbanPulse modules acts as a so-called micro service which offers its functionality to the other modules. The interaction between the modules is realized by the Vert.X message bus system that allows asynchronous communication. This approach enables to scale the platform over multiple instances depending on the required resources.
 
-The management modules contain the configuration of the whole system and control the other modules. A set of REST APls allows users and applications to manage sensors, connectors, users and subscriptions [update listener] for events.
+The management modules contain the configuration of the whole system and control the other modules. A set of [REST APls](https://restfulapi.net/) allows users and applications to manage sensors, connectors, users and subscriptions for events.
 
 ***
 ## Connectors
