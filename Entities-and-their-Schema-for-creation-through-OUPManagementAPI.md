@@ -180,13 +180,19 @@ REST APIs to retrieve historic data from the persistence. Please use browser or 
 Using the below GET query retrives the list of historic API calls possible:
 ![image](https://user-images.githubusercontent.com/102675978/171025848-66651c7b-0469-48ad-8324-91304ab5c7c3.png)
 
+***
+
 GET Request: https://localhost:4443/UrbanPulseData/historic/sensordata?sid=575357&since=2022-05-17T05:24:47.362Z&until=2022-05-18T10:24:47.362Z
 
 Use SID created for the Sensor
 
+***
+
 GET Request: https://localhost:4443/UrbanPulseData/historic/sensordata?eventtypeName=sampleEventType&since=2022-05-17T05:24:47.362Z&until=2022-05-18T10:24:47.362Z
 
 Use the eventname created
+
+***
 
 GET Request: https://localhost:4443/UrbanPulseData/historic/sensordata?eventtype=254255&since=2022-05-17T05:24:47.362Z&until=2022-05-18T10:24:47.362Z
 
