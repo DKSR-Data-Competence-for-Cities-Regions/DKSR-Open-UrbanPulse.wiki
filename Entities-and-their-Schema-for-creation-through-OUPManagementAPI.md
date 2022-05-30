@@ -177,5 +177,7 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/permissions
 
 REST APIs to retrieve historic data from the persistence. Please use browser or some other Web Service consuming application to use the APIs. They are not available on OUPManagementAPI URL.
 
+![image](https://user-images.githubusercontent.com/102675978/171025848-66651c7b-0469-48ad-8324-91304ab5c7c3.png)
+
 
 GET Request: https://pilot.dksr.city/UrbanPulseData/historic/sensordata?eventTypeName=tomTomIncidentDataEventType&since=2022-05-17T05:24:47.362Z&until=2022-05-18T10:24:47.362Z
