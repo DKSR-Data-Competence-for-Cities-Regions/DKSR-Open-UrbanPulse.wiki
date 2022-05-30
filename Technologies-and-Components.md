@@ -4,4 +4,17 @@ The core components of OUP are developed in JAVA using the [JEE7](https://docs.o
 
 The management modules are deployed on Payara application servers while the modules involved in the event processing are operating in a Vert.X cluster. Each of the UrbanPulse modules acts as a so-called micro service which offers its functionality to the other modules. The interaction between the modules is realized by a message bus system that allows asynchronous communication. This approach enables to scale the platform over multiple instances depending on the required resources.
 
+***
+
 To enable often closed heterogeneous data sources to send data to OUP, connectors are required. Connectors implement interfaces to external systems, from legacy systems to IoT devices. Implementations can deal with a wide variety of interfaces, from modern connectors using [REST](https://www.redhat.com/en/topics/api/what-is-a-rest-api) and [JSON](https://www.json.org/json-en.html) to CSV file readers or access through legacy system APIs. Connectors are modular wrapper application that provides push abilities to the data sources. In this way, OUP has the capability to collect and analyse urban public and real time data from a huge number of information and sensor systems, like a traffic management system (TMS). Events that are pushed into the UrbanPulse interfaces are forwarded to the modules of the processing layer. This layer contains Persistence modules for long term storage, Event Processor modules, and the Analytics modules.
+
+***
+
+Events that are pushed into the UrbanPulse interfaces are forwarded to the modules of the processing layer. This layer contains Persistence modules for long term storage, Event Processor modules, and the Analytics modules. The Persistence Module uses [PostgreSQL](https://www.postgresql.org/) storage technology to store the received and processed data using [JDBC](https://docs.oracle.com/javase/8/docs/technotes/guides/jdbc/) Connections. The data and the metadat for the entities involved in the OUP are stored in SQL format(rows and columns) for further retrieval. Further, the [EsperTech](https://www.espertech.com/) Complex Event Processing technology is used for real-time analysis, monitoring and alert dispertion from the incoming events and data. EsperTech uses SQL queries for reading and processing the data streams from the Postgres database.
+***
+
+
+The Outbound Interface connects the client side with the backend services. To ensure reusability, each analytics service and data source is designed as a service. Therefore, the [ui!] UrbanPulse API can also be considered as a facade for the urban data sources and analytics services. The communication between the backend services and the client applications is realized by a combination of a pub/sub system for event data and RESTful interfaces for persistent data.
+
+The management modules contain the configuration of the whole system and control the other modules. A set of REST APls allows users and applications to manage sensors, connectors, users and subscriptions [update listener] for events.
+
