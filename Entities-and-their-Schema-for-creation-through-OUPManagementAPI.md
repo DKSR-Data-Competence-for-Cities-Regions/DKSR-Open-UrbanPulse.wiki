@@ -112,6 +112,18 @@ Entities and their Schema for creation through OUPManagementAPI
         "category": "38fce754-3302-4943-a95f-9c8a9dc01413" 
 }
 ```
+
+User Creation
+---------------
+```
+{
+  "name": "TestUser",
+  "password": "pass",  
+  "permissions": [
+    "f4525252-8428-4ae6-ba89-390e7259c363"
+  ]
+}
+```
 User permission
 ---------------
 ```
