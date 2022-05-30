@@ -1,1 +1,1 @@
-[Entities and their Schema for creation through OUPManagementAPI](https://www.ui.city/en/)
+Entities and their Schema for creation through OUPManagementAPI
