@@ -102,13 +102,14 @@ Update Listeners allow data recorded by the Statements to be exposed through Web
 POST request: https://localhost:8181/UrbanPulseManagement/api/statements/cef35b15-acb8-40bd-a000-539ce8baf1b9/update-listeners 
 
 Here "cef35b15-acb8-40bd-a000-539ce8baf1b9" is the Unique ID of the Statement "sampleEventTypeStatement" created.
+![image](https://user-images.githubusercontent.com/102675978/171033182-6a1b4006-9f08-44a5-a672-b0663e75798c.png)
+
 ```
 {
   "target": "wss://localhost:3210/OutboundInterfaces/outbound/sampleEventTypeStatement"
 }
 ```
 
-![image](https://user-images.githubusercontent.com/102675978/171033048-fd311527-a462-4de3-a9fc-86c90e64811d.png)
 
 ### Virtual Sensor
 
