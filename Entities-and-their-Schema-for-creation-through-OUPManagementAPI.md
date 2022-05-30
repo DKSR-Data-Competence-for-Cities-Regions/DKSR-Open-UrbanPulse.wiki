@@ -107,6 +107,9 @@ Here "cef35b15-acb8-40bd-a000-539ce8baf1b9" is the Unique ID of the Statement "s
   "target": "wss://localhost:3210/OutboundInterfaces/outbound/sampleEventTypeStatement"
 }
 ```
+
+![image](https://user-images.githubusercontent.com/102675978/171033048-fd311527-a462-4de3-a9fc-86c90e64811d.png)
+
 ### Virtual Sensor
 
 Virual Sensors expose the Complex Event 
