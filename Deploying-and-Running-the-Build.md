@@ -36,7 +36,7 @@ Insert Image here
 
 13. Use **Choose File** to navigate to the ***.war** file in **/UrbanPulseManagement/target** and select it.
 
-14. Click **OK** and wait. (It would be good to change the **Context Root** to **UrbanPulseManagement**). The API will then be accesible at http(s)://{hostname}:{port}/{ContextRoot}/ 
+14. Click **OK** and wait. (It would be good to change the **Context Root** to **UrbanPulseManagement**). The API will then be accesible at **http(s)://{hostname}:{port}/{ContextRoot}/** 
 
 
 
