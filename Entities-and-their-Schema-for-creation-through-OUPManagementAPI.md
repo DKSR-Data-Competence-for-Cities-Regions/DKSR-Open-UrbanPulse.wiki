@@ -2,7 +2,7 @@ Entities and their Schema for creation through OUPManagementAPI
 
 # Connector
  ------------- 
-  
+  ```
   {
 
     "description": {
@@ -10,9 +10,10 @@ Entities and their Schema for creation through OUPManagementAPI
      },
     "sensors": []
   }
-
+```
 # EventType
 --------------
+```
 	{
 			  "name": "sampleEventType",
 			  "description": {
@@ -29,10 +30,10 @@ Entities and their Schema for creation through OUPManagementAPI
 			"SID": "string"
 			  }
 	}
-
+```
 # Category
 ----------------
-
+```
 {
 
     "name": "TestCategoryFirst",
@@ -41,8 +42,13 @@ Entities and their Schema for creation through OUPManagementAPI
 
   }
 
+```
+
+
 # Sensor
 -------------------------
+```
+
 {
     "eventtype": "02cac630-13e6-41e3-ab20-1a203451a82e",
     "senderid": "31701581-5766-4f61-a846-c3803b7ae97b",
@@ -55,21 +61,26 @@ Entities and their Schema for creation through OUPManagementAPI
 	}
 }
 
+```
+
+
 # Creating Statement
 -------------------
+```
 
 {
       "name": "sampleEventTypeStatement",
       "query": "select * from sampleEventType"
 }
-
+```
 # Creating the update listeners
 -------------------------------
+```
 
 {
   "target": "wss://localhost:3210/OutboundInterfaces/outbound/sampleEventTypeStatement"
 }
-
+```
 # Virtual Sensor
 ----------------
 ```
