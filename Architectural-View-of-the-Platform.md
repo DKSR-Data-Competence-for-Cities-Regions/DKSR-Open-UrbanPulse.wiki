@@ -25,5 +25,5 @@ Once the data is stored, the Outbound Layer enables the data to be accessed usin
 ## Model
 OUP defines a distinct data flow architecture for more flexibility in modeling and data processing. The data flow is described and describe and build:
 
-<img width="800" alt="image" src="https://user-images.githubusercontent.com/102658834/171011321-7d21ff96-8a22-43fd-9436-5d73667182bd.png">
+![image](https://user-images.githubusercontent.com/102658834/171012556-c7b96a38-7277-496f-99f4-4dbaf7b5802e.png)
 
