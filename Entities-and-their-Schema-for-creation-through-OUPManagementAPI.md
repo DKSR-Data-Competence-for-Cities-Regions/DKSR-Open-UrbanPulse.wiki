@@ -19,6 +19,8 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/connectors
 
 An EventType records the data coming from the Connectors. For this, a JSON formatted Schema needed to be provided for the event to record the incoming data in a specific format.
 --------------
+POST Request: https://localhost:8181/UrbanPulseManagement/api/eventtypes
+
 ```
 	{
 			  "name": "sampleEventType",
@@ -41,7 +43,7 @@ An EventType records the data coming from the Connectors. For this, a JSON forma
 
 Used to group Sensors together. For example, Connectors report data from different Sensors where different Sensors having their own SIDs report data for temperature and pressue. These Sensors having Temeperature and Pressure values can be grouped together in individual categories.
 ----------------
-
+POST request: https://localhost:8181/UrbanPulseManagement/api/categories
 ```
 {
 
@@ -58,7 +60,7 @@ Used to group Sensors together. For example, Connectors report data from differe
 
 The actual entity sending data through the Connector to the OUP.
 -------------------------
-
+POST request: https://localhost:8181/UrbanPulseManagement/api/sensors
 ```
 {
     "eventtype": "02cac630-13e6-41e3-ab20-1a203451a82e", //ID of the eventtype created above 
@@ -73,13 +75,14 @@ The actual entity sending data through the Connector to the OUP.
 	}
 }
 ```
+This adds the Sensor's Unique ID or registers the created Sensor to the respective Connector, Event and Category. By using following GET requests this registration can be observed: 
 
 
 # Creating Statement
 
 Statements in OUP Context are EsperTech based SQL Statements, that are used to retrieve and manipulate data stored in the persistence modules.
 -------------------
-
+POST request: https://localhost:8181/UrbanPulseManagement/api/statements
 ```
 {
       "name": "sampleEventTypeStatement",
@@ -90,7 +93,9 @@ Statements in OUP Context are EsperTech based SQL Statements, that are used to r
 
 Update Listeners allow data recorded by the Statements to be exposed through Websockets as streaming data. 
 -------------------------------
+POST request: https://localhost:8181/UrbanPulseManagement/api/statements/cef35b15-acb8-40bd-a000-539ce8baf1b9/update-listeners 
 
+Here "cef35b15-acb8-40bd-a000-539ce8baf1b9" is the Unique ID of the Statement "sampleEventTypeStatement" created.
 ```
 {
   "target": "wss://localhost:3210/OutboundInterfaces/outbound/sampleEventTypeStatement"
@@ -100,52 +105,55 @@ Update Listeners allow data recorded by the Statements to be exposed through Web
 
 Virual Sensors expose the Complex Event 
 ----------------
-
+POST request: https://localhost:8181/UrbanPulseManagement/api/virtualsensors
 ```
 {
   "statements": [
     {
       "name": "testStatementVSEventType",
-      "query": "select * from TestEventType1"
+      "query": "select temperature from sampleEventType"
     }
   ],             
-       "targets": [], &&thePersistence && wss>outbound & 
+       "targets": [], //to be left blank or add a wss listener URL or add thePersistence if the result is to be stored in persistence
        "eventTypes": [],
         "resultEventType": {
             "name": "testVSEvent",
             "config": {    
-              "countrycode": "string",
+              "temperature ": "double",
                 "timestamp": "java.util.Date",
                 "SID": "string" 
             }, 
         "description": { 
-                "countrycode": "country code of sensor",
-                "timestamp": "timestamp of data retrieva",
-                 "SID": "SIDs of the Virtual Sensor collecting events - is mandatory"                  
+                "temperature ": "temperature value recorded",
+                "timestamp": "timestamp of data retrieval",
+                 "SID": "SIDs of the Virtual Sensor collecting events" //is mandatory
             }
         },
         "description": {
             "Virtual Sensor": "Returns trial virtual sensor"
         },
-        "category": "38fce754-3302-4943-a95f-9c8a9dc01413" 
+        "category": "38fce754-3302-4943-a95f-9c8a9dc01413" //category ID created above
 }
 ```
 
 User Creation
 
+Creation of a new user on the OUPManagement 
 ---------------
+POST request: https://localhost:8181/UrbanPulseManagement/api/users
 ```
 {
   "name": "TestUser",
   "password": "pass",  
   "permissions": [
-    "f4525252-8428-4ae6-ba89-390e7259c363"
+    "f4525252-8428-4ae6-ba89-390e7259c363" // use the IDs of the permissions as provided by the permissions API https://localhost:8181/UrbanPulseManagement/api/permissions
   ]
 }
 ```
 
-User permission
+Updating existing User Permission
 ---------------
+POST request: https://localhost:8181/UrbanPulseManagement/api/permissions
 ```
 
 {
