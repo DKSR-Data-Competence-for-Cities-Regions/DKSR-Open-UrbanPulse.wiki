@@ -3,7 +3,18 @@ UrbanPulse has a scalable microservice architecture for data processing and anal
 The core services are written in Java and can run on different [virtual] infrastructures. The platform consists of different types of modules that provide specific services to the other modules of the platform. To provide a service, the modules can leverage existing Software as a Service [SaaS] technologies [e.g., databases, storage, and connectivity]. Due to its modular architecture, the platform supports a scale-up strategy by increasing the virtual resources of a node [CPU, memory, etc.] as well as a scale-out strategy where individual modules can be deployed multiple times on different nodes. The main functional requirements are a holistic view of the data of different [urban] domains [mobility, energy, environment and administration], in order to identify optimization opportunities.
 
 Below is a diagram depicting the main architectural components of the OUP:
+
 ![OUP Core Architectural Components](https://github.com/DKSR-Data-Competence-for-Cities-Regions/Pictures-Repo/blob/c899b88a9bd5613e243641c0592c20361c9267b3/DKSR%20OUP%20Arch%20Basic.png)
+
+1. **Connector Layer**: The Connector layer is the data injestion layer for OUP Platform. It enables consumption of data from the various IoT platforms, Management Systems and Web-based Services. Using HTTPs it communicates the data to the core OUP.
+
+2. **Integration Layer**: This layer is the interconnection for the Connector layer which using the HTTPs connections enables the OUP Core to consume the data and events coming from the Connector layer.
+
+3. **Aggregation Layer**: This layer enables to store the data consumed in a database that is built into the platform. It allows for querying, processing and exposing the data stored. Further, using Compley Event P4rocessing mechansims, it wllows for further analysis, manipulation, aggregation and refinement of data stored. 
+
+4. **Outbound Layer**: Once the data is stored, the Outbound Layer enables the data to be accessed using the REST and WebSocket interfaces. The OUP Mananagement API allows for accessing the various modules and entities exposed by the OUP and the Historic Data API allows for queriyng the historic data stored. The real-time Data stored on the platform is accessible via WSS and HTTPs interfaces while the Historic Data is avialable through HTTP interfaces. 
+
+
 
 ![VertX and OUP](https://github.com/DKSR-Data-Competence-for-Cities-Regions/Pictures-Repo/blob/975db2c1e0e6a42ac7b14f4bfa76ba571d8dc9a2/vertx_picture.png)
 
