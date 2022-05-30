@@ -22,5 +22,8 @@ This layer enables to store the data consumed in a database that is built into t
 
 Once the data is stored, the Outbound Layer enables the data to be accessed using the REST and WebSocket interfaces. The OUP Mananagement API allows for accessing the various modules and entities exposed by the OUP and the Historic Data API allows for queriyng the historic data stored. The real-time Data stored on the platform is accessible via WSS and HTTPs interfaces while the Historic Data is avialable through HTTP interfaces. 
 
+## Model
+OUP defines a distinct data flow architecture for more flexibility in modeling and data processing. The data flow is described and describe and build:
 
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/102658834/171011321-7d21ff96-8a22-43fd-9436-5d73667182bd.png">
 
