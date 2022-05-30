@@ -1,8 +1,9 @@
 Entities and their Schema for creation through OUPManagementAPI
 
-# Connector
+### Connector
 
 A Connector connects the end data sources (sensors) to the OUP by sending data. Below is a sample schema for creating a connector. 
+
  ------------- 
 POST request: https://localhost:8181/UrbanPulseManagement/api/connectors
 
@@ -15,9 +16,10 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/connectors
   }
 ```
 
-# EventType
+### EventType
 
 An EventType records the data coming from the Connectors. For this, a JSON formatted Schema needed to be provided for the event to record the incoming data in a specific format.
+
 --------------
 POST Request: https://localhost:8181/UrbanPulseManagement/api/eventtypes
 
@@ -39,9 +41,10 @@ POST Request: https://localhost:8181/UrbanPulseManagement/api/eventtypes
 			  }
 	}
 ```
-# Category
+### Category
 
 Used to group Sensors together. For example, Connectors report data from different Sensors where different Sensors having their own SIDs report data for temperature and pressue. These Sensors having Temeperature and Pressure values can be grouped together in individual categories.
+
 ----------------
 POST request: https://localhost:8181/UrbanPulseManagement/api/categories
 ```
@@ -56,9 +59,10 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/categories
 ```
 
 
-# Sensor
+### Sensor
 
 The actual entity sending data through the Connector to the OUP.
+
 -------------------------
 POST request: https://localhost:8181/UrbanPulseManagement/api/sensors
 ```
@@ -78,9 +82,10 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/sensors
 This adds the Sensor's Unique ID or registers the created Sensor to the respective Connector, Event and Category. By using following GET requests this registration can be observed: 
 
 
-# Creating Statement
+### Creating Statement
 
 Statements in OUP Context are EsperTech based SQL Statements, that are used to retrieve and manipulate data stored in the persistence modules.
+
 -------------------
 POST request: https://localhost:8181/UrbanPulseManagement/api/statements
 ```
@@ -89,9 +94,10 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/statements
       "query": "select * from sampleEventType" // select all fields from the event type created 
 }
 ```
-# Creating the update listeners
+### Creating the update listeners
 
 Update Listeners allow data recorded by the Statements to be exposed through Websockets as streaming data. 
+
 -------------------------------
 POST request: https://localhost:8181/UrbanPulseManagement/api/statements/cef35b15-acb8-40bd-a000-539ce8baf1b9/update-listeners 
 
@@ -101,9 +107,10 @@ Here "cef35b15-acb8-40bd-a000-539ce8baf1b9" is the Unique ID of the Statement "s
   "target": "wss://localhost:3210/OutboundInterfaces/outbound/sampleEventTypeStatement"
 }
 ```
-# Virtual Sensor
+### Virtual Sensor
 
 Virual Sensors expose the Complex Event 
+
 ----------------
 POST request: https://localhost:8181/UrbanPulseManagement/api/virtualsensors
 ```
@@ -136,9 +143,10 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/virtualsensors
 }
 ```
 
-User Creation
+### User Creation
 
 Creation of a new user on the OUPManagement 
+
 ---------------
 POST request: https://localhost:8181/UrbanPulseManagement/api/users
 ```
@@ -151,7 +159,8 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/users
 }
 ```
 
-Updating existing User Permission
+### Updating existing User Permission
+
 ---------------
 POST request: https://localhost:8181/UrbanPulseManagement/api/permissions
 ```
