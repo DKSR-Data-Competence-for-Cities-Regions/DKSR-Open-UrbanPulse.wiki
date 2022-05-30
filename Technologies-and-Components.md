@@ -1,4 +1,4 @@
-The core components of OUP are developed in JAVA using the [JEE7](https://docs.oracle.com/javaee/7/index.html) and [Eclipse Vert.x V4](https://vertx.io/) frameworks. The management components are deployed on a [Payara 5](https://www.payara.fish/) application server, while the components involved in event processing are based on Eclipse Vert.x. The image below depicts the primray Components involved:
+The core components of OUP are developed in JAVA using the [JEE7](https://docs.oracle.com/javaee/7/index.html) and [Eclipse Vert.x V4](https://vertx.io/) frameworks. The management components are deployed on a [Payara 5](https://www.payara.fish/) application server, while the components involved in event processing are based on Eclipse Vert.x. The image below depicts the primary Components involved:
 
 ![VertX and OUP](https://github.com/DKSR-Data-Competence-for-Cities-Regions/Pictures-Repo/blob/b40514afd5b5128d1a5cbd8db4b0389ac67ccfb4/vertx_picture.png)
 
