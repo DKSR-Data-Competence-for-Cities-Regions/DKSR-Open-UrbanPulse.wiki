@@ -30,9 +30,14 @@ Insert Image here
 
 11. The project can be built with **mvn clean install** (located under  /UrbanPulse/ ausführen). As a result, a *.war Datei  file is will be created at **UrbanPulse/UrbanPulseManagement/target**.
 
-12. The file can also be deployed to Payara in Payar‘s management page, under unter **Applications -> Deploy**.
+12. The file can also be deployed to Payara in Payara‘s management page, under unter **Applications -> Deploy**.
 
 ![image](https://user-images.githubusercontent.com/102658834/170982081-fbee5a03-3185-4149-9db4-393f90baac64.png)
+
+13. Use **Choose File** to navigate to the ***.war** file in **/UrbanPulseManagement/target** and select it.
+
+14. Click **OK** and wait. (It would be good to change the **Context Root** to **UrbanPulseManagement**). The API will then be accesible at http(s)://{hostname}:{port}/{ContextRoot}/ 
+
 
 
 
