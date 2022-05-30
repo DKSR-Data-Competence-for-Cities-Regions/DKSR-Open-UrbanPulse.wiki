@@ -6,13 +6,21 @@ Below is a diagram depicting the main architectural components of the OUP:
 
 ![OUP Core Architectural Components](https://github.com/DKSR-Data-Competence-for-Cities-Regions/Pictures-Repo/blob/c899b88a9bd5613e243641c0592c20361c9267b3/DKSR%20OUP%20Arch%20Basic.png)
 
-###  **Connector Layer**: The Connector layer is the data injestion layer for OUP Platform. It enables consumption of data from the various IoT platforms, Management Systems and Web-based Services. Using HTTPs it communicates the data to the core OUP.
+###  **Connector Layer**
 
-###  **Integration Layer**: This layer is the interconnection for the Connector layer which using the HTTPs connections enables the OUP Core to consume the data and events coming from the Connector layer.
+The Connector layer is the data injestion layer for OUP Platform. It enables consumption of data from the various IoT platforms, Management Systems and Web-based Services. Using HTTPs it communicates the data to the core OUP.
 
-###  **Aggregation Layer**: This layer enables to store the data consumed in a database that is built into the platform. It allows for querying, processing and exposing the data stored. Further, using Complex Event Processing mechanisms, it allows for further analysis, manipulation, aggregation and refinement of data stored. 
+###  **Integration Layer**
 
-###  **Outbound Layer**: Once the data is stored, the Outbound Layer enables the data to be accessed using the REST and WebSocket interfaces. The OUP Mananagement API allows for accessing the various modules and entities exposed by the OUP and the Historic Data API allows for queriyng the historic data stored. The real-time Data stored on the platform is accessible via WSS and HTTPs interfaces while the Historic Data is avialable through HTTP interfaces. 
+This layer is the interconnection for the Connector layer which using the HTTPs connections enables the OUP Core to consume the data and events coming from the Connector layer.
+
+###  **Aggregation Layer**
+
+This layer enables to store the data consumed in a database that is built into the platform. It allows for querying, processing and exposing the data stored. Further, using Complex Event Processing mechanisms, it allows for further analysis, manipulation, aggregation and refinement of data stored. 
+
+###  **Outbound Layer**
+
+Once the data is stored, the Outbound Layer enables the data to be accessed using the REST and WebSocket interfaces. The OUP Mananagement API allows for accessing the various modules and entities exposed by the OUP and the Historic Data API allows for queriyng the historic data stored. The real-time Data stored on the platform is accessible via WSS and HTTPs interfaces while the Historic Data is avialable through HTTP interfaces. 
 
 
 
