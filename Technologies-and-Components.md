@@ -20,7 +20,7 @@ Events that are pushed into the UrbanPulse interfaces are forwarded to the modul
 
 ## Outbound Interface
 
-The Outbound Interface connects the client side with the backend services. To ensure reusability, each analytics service and data source is designed as a service. Therefore, the [ui!] UrbanPulse API can also be considered as a facade for the urban data sources and analytics services. The communication between the backend services and the client applications is realized by a combination of a pub/sub system for event data and RESTful interfaces for persistent data.
+The Outbound Interface connects the client side with the backend services. To ensure reusability, each analytics service and data source is designed as a service. Therefore, the UrbanPulse API can also be considered as a facade for the urban data sources and analytics services. The communication between the backend services and the client applications is realized by a combination of a pub/sub system for event data and RESTful interfaces for persistent data.
 
 
 
