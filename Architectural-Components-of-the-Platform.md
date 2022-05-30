@@ -16,8 +16,3 @@ Below is a diagram depicting the main architectural components of the OUP:
 
 
 
-![VertX and OUP](https://github.com/DKSR-Data-Competence-for-Cities-Regions/Pictures-Repo/blob/975db2c1e0e6a42ac7b14f4bfa76ba571d8dc9a2/vertx_picture.png)
-
-
-
-
