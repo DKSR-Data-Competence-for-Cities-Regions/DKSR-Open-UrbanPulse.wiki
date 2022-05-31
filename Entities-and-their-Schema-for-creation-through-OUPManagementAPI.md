@@ -152,6 +152,7 @@ Creation of a new user on the OUPManagement
 
 Prerequisite: Get the permissions available using the GET Request: https://localhost:8181/UrbanPulseManagement/api/permissions
 Then use the permission IDs to be used in the user creation
+
 ---------------
 POST request: https://localhost:8181/UrbanPulseManagement/api/users
 ```
