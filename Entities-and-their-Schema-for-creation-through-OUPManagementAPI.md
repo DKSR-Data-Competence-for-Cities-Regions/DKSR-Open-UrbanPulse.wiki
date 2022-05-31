@@ -69,7 +69,7 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/sensors
     "eventtype": "02cac630-13e6-41e3-ab20-1a203451a82e", //ID of the eventtype created above 
     "senderid": "31701581-5766-4f61-a846-c3803b7ae97b", //ID of the connector created above 
     "categories": ["2b386d2b-b5d2-4b91-9b8a-07a54b1c764e"], //ID of the Category created above 
-    "description": {"Sample Sensor to test"}, //String description,
+    "description": {"name":"Sample Sensor to test"}, //String description,
     "temperature": 25, 
     "location": { //Event data fields as provided in the event schema
 		"type": "lon/lat",
