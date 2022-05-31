@@ -112,7 +112,7 @@ Here "cef35b15-acb8-40bd-a000-539ce8baf1b9" is the Unique ID of the Statement "s
 
 ### Virtual Sensor
 
-Virual Sensors expose the Complex Event 
+Virual Sensors expose the Complex Event Processing mechanism of OUP. It uses EsperTech SQL based queries to retrieve, filter, aggregate and analyse data. 
 
 ----------------
 POST request: https://localhost:8181/UrbanPulseManagement/api/virtualsensors
@@ -124,7 +124,7 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/virtualsensors
       "query": "select temperature from sampleEventType"
     }
   ],             
-       "targets": [], //to be left blank or add a wss listener URL or add thePersistence if the result is to be stored in persistence
+       "targets": [], //leave blank or add a wss listener URL for realtime streaming data or add thePersistence if the result is to be stored in persistence(historic data for future retrieval)
        "eventTypes": [],
         "resultEventType": {
             "name": "testVSEvent",
