@@ -1,5 +1,7 @@
 Entities and their Schema for creation through OUPManagementAPI
 
+> Remove the comments from the JSON Objects before using
+
 ### Connector
 
 A Connector connects the end data sources (sensors) to the OUP by sending data. Below is a sample schema for creating a connector. 
