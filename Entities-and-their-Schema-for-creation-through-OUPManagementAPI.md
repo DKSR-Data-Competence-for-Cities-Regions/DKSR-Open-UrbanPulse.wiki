@@ -49,11 +49,8 @@ Used to group Sensors together. For example, Connectors report data from differe
 POST request: https://localhost:8181/UrbanPulseManagement/api/categories
 ```
 {
-
     "name": "TestCategoryFirst",
-
     "description": { "Category Desc": "Category for all temperature sensors"}
-
   }
 
 ```
@@ -169,8 +166,7 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/users
 POST request: https://localhost:8181/UrbanPulseManagement/api/permissions
 ```
 
-{
-  
+{  
   "permissions": [
     "f4525252-8428-4ae6-ba89-390e7259c363"
   ]
