@@ -170,6 +170,8 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/users
 
 ---------------
 POST request: https://localhost:8181/UrbanPulseManagement/api/permissions
+![image](https://user-images.githubusercontent.com/102675978/171109197-d250ee70-f0be-49c4-b8a6-183e75193ee1.png)
+
 ```
 
 {  
