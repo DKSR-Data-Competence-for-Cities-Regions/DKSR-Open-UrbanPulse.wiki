@@ -1,4 +1,4 @@
-1. Download code from the [DKSR github repository] (https://github.com/DKSR-Data-Competence-for-Cities-Regions/DKSR-Open-UrbanPulse)
+1. Download code from the [DKSR github repository](https://github.com/DKSR-Data-Competence-for-Cities-Regions/DKSR-Open-UrbanPulse)
 
 2. Import the code in IntelliJ or any other IDE
 
