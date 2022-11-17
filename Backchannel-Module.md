@@ -18,9 +18,11 @@ In order to do this:
 
 ##  **REST API for Backchannel Use**
 
-URL : https://freiburg-staging.dksr.city/backchannel/queries
-HTTP Request Type: GET
-Authorization: Same as provided for websocket API calls
+**URL** : https://localhost:8181/backchannel/queries
+
+**HTTP Request Type**: GET
+
+Authorization: Same as configured for the Backchannel module i.e. username and password.  
 -----------------------------------------------------------------
 ```
 JSON Body for queries
