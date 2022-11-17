@@ -22,7 +22,7 @@ In order to do this:
 
 **HTTP Request Type**: GET
 
-Authorization: Same as configured for the Backchannel module i.e. username and password.  
+**Authorization**: Same as configured for the Backchannel module i.e. username and password.  
 
 -----------------------------------------------------------------
 
@@ -42,7 +42,7 @@ Authorization: Same as configured for the Backchannel module i.e. username and p
 "condition" : { "Field_name" : [ List of field names from the database for calculation ] } --- is optional
 }
 ```
-Example Query 1: calculates mean for speed and size observed for a traffic event for the given time slots. Here the traffic event contains all the vehicles passing through a city recorded by a traffic sensor which senses the speed of the vehicles and the size of the vehicles.
+**Example Query 1**: calculates mean for speed and size observed for a traffic event for the given time slots. Here the traffic event contains all the vehicles passing through a city recorded by a traffic sensor which senses the speed of the vehicles and the size of the vehicles.
 
 ```
 {
@@ -58,7 +58,7 @@ Example Query 1: calculates mean for speed and size observed for a traffic event
 }
 ```
 
-Example Query 2: calculates mean for speed and size observed for the database key fields for the given time slots. Here the condition specified is the vehicle ID of one vehicle which passes through the traffic sensor frequently. The traffic event contains all the vehicles passing through a city recorded by a traffic sensor which senses the speed of the vehicles and the size of the vehicles.
+**Example Query 2**: calculates mean for speed and size observed for the database key fields for the given time slots. Here the condition specified is the vehicle ID of one vehicle which passes through the traffic sensor frequently. The traffic event contains all the vehicles passing through a city recorded by a traffic sensor which senses the speed of the vehicles and the size of the vehicles.
 
 ```
 {
