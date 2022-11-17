@@ -23,9 +23,12 @@ In order to do this:
 **HTTP Request Type**: GET
 
 Authorization: Same as configured for the Backchannel module i.e. username and password.  
+
 -----------------------------------------------------------------
+
+**JSON Body for queries**
+
 ```
-JSON Body for queries
 {
 "senderID" : " ID of the sender ",
 "eventType" : "the event type for which the data is to be queried",
@@ -36,7 +39,7 @@ JSON Body for queries
         "until" : " Date until which the codes need to be queried where Until>=Since ",
         "fields" : [fields or properties for which the calculation is to be done]
     },
-"condition" : { "Field_name" : [ List of field names from the database for calculation ] }
+"condition" : { "Field_name" : [ List of field names from the database for calculation ] } --- is optional
 }
 ```
 Example Query 1: calculates mean for speed and size observed for a traffic event for the given time slots. Here the traffic event contains all the vehicles passing through a city recorded by a traffic sensor which senses the speed of the vehicles and the size of the vehicles.
