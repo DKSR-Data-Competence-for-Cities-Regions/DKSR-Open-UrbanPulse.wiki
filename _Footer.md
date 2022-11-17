@@ -1,0 +1,1 @@
+The usage of Backchannel Module requires use of ElasticSearch Datbase as the second level of Persistence which would be published in the next release.
