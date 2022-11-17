@@ -13,7 +13,7 @@ In order to do this:
 
 ![up_backchannel table](https://user-images.githubusercontent.com/102658834/202442546-01cc17db-8f23-4753-8d84-d6b4fd65b917.png)
 
-3. In case, other user have to be created for Backchannel module, then a separate username and password has to be created for it in "up_users" table. Then an tool like https://bcrypt.online/ with 10 as cost factor can be used to generate the password hash. Or else, code and libraries such as here "https://dzone.com/articles/hashing-passwords-in-java-with-bcrypt" can be used to generate the hash for the given password- 
+3. In case, other user have to be created for Backchannel module, then a separate username and password has to be created for it in "up_users" table. Then an tool like https://bcrypt.online/ with 10 as cost factor can be used to generate the password hash. Or else, code and libraries such as here https://dzone.com/articles/hashing-passwords-in-java-with-bcrypt can be used to generate the hash for the given password- 
 
 ##  **Backchannel Setup**
 
