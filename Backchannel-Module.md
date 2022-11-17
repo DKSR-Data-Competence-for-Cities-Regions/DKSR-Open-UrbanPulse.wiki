@@ -20,7 +20,7 @@ In order to do this:
 
 Query 1: calculates mean for speed and length observed for the 2 cameras for the given time slots
 
-''
+```
 {
 "senderID" : "SenderUser",
 "eventType" : "ExampleEvent",
@@ -32,11 +32,11 @@ Query 1: calculates mean for speed and length observed for the 2 cameras for the
         "fields" : ["speed","distance"]
     }
 }
-''
+```
 
 Query 2: calculates mean for speed and length observed for the 1/2 cameras for the given time slots --- here the condition specified is the host IP of the camera 
 
-''
+```
 {
 "senderID" : "SenderUser",
 "eventType" : "ExampleEvent",
@@ -51,4 +51,4 @@ Query 2: calculates mean for speed and length observed for the 1/2 cameras for t
          "DatabaseField" : ["Key_identifier"]
     }
 }
-''
+```
