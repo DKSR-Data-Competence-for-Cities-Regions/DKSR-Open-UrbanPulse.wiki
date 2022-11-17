@@ -14,5 +14,41 @@ In order to do this:
 
 3. In case, other user have to be created for Backchannel module, then a separate username and password has to be created for it in "up_users" table. Then an tool like https://bcrypt.online/ with 10 as cost factor can be used to generate the password hash. Or else, code and libraries such as here "https://dzone.com/articles/hashing-passwords-in-java-with-bcrypt" can be used to generate the hash for the given password- 
 
+##  **Backchannel Setup**
 
-##  **REST API for Backchannel Use *
+##  **REST API for Backchannel Use **
+
+Query 1: calculates mean for speed and length observed for the 2 cameras for the given time slots
+
+''
+{
+"senderID" : "SenderUser",
+"eventType" : "ExampleEvent",
+"operationType" : "meanCalculation",
+"parameter" :
+    {
+        "since" : "2022-11-11T08:31:00.000Z",
+        "until" : "2022-11-11T11:34:00.000Z",
+        "fields" : ["speed","distance"]
+    }
+}
+''
+
+Query 2: calculates mean for speed and length observed for the 1/2 cameras for the given time slots --- here the condition specified is the host IP of the camera 
+
+''
+{
+"senderID" : "SenderUser",
+"eventType" : "ExampleEvent",
+"operationType" : "meanCalculation",
+"parameter" :
+    {
+        "since" : "2022-11-11T08:31:00.000Z",
+        "until" : "2022-11-11T11:34:00.000Z",
+        "fields" : ["speed","distance"]
+    },
+    "condition": {
+         "DatabaseField" : ["Key_identifier"]
+    }
+}
+''
