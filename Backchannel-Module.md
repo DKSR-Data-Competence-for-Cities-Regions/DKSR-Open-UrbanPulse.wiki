@@ -16,25 +16,44 @@ In order to do this:
 
 ##  **Backchannel Setup**
 
-##  **REST API for Backchannel Use **
+##  **REST API for Backchannel Use**
 
-Query 1: calculates mean for speed and length observed for the 2 cameras for the given time slots
+URL : https://freiburg-staging.dksr.city/backchannel/queries
+HTTP Request Type: GET
+Authorization: Same as provided for websocket API calls
+-----------------------------------------------------------------
+```
+JSON Body for queries
+{
+"senderID" : " ID of the sender ",
+"eventType" : "the event type for which the data is to be queried",
+"operationType" : "type of operation for the query",
+"parameter" : ---- Parameters to be specified
+    {
+        "since" : "Date from which the codes need to be queried",
+        "until" : " Date until which the codes need to be queried where Until>=Since ",
+        "fields" : [fields or properties for which the calculation is to be done]
+    },
+"condition" : { "Field_name" : [ List of field names from the database for calculation ] }
+}
+```
+Example Query 1: calculates mean for speed and size observed for a traffic event for the given time slots. Here the traffic event contains all the vehicles passing through a city recorded by a traffic sensor which senses the speed of the vehicles and the size of the vehicles.
 
 ```
 {
 "senderID" : "SenderUser",
-"eventType" : "ExampleEvent",
+"eventType" : "TrafficEvent",
 "operationType" : "meanCalculation",
 "parameter" :
     {
         "since" : "2022-11-11T08:31:00.000Z",
         "until" : "2022-11-11T11:34:00.000Z",
-        "fields" : ["speed","distance"]
+        "fields" : ["speed","size"]
     }
 }
 ```
 
-Query 2: calculates mean for speed and length observed for the 1/2 cameras for the given time slots --- here the condition specified is the host IP of the camera 
+Example Query 2: calculates mean for speed and size observed for the database key fields for the given time slots. Here the condition specified is the vehicle ID of one vehicle which passes through the traffic sensor frequently. The traffic event contains all the vehicles passing through a city recorded by a traffic sensor which senses the speed of the vehicles and the size of the vehicles.
 
 ```
 {
@@ -45,10 +64,10 @@ Query 2: calculates mean for speed and length observed for the 1/2 cameras for t
     {
         "since" : "2022-11-11T08:31:00.000Z",
         "until" : "2022-11-11T11:34:00.000Z",
-        "fields" : ["speed","distance"]
+        "fields" : ["speed","size"]
     },
     "condition": {
-         "DatabaseField" : ["Key_identifier"]
+         "DatabaseField" : ["Vehicle_Id"]
     }
 }
 ```
