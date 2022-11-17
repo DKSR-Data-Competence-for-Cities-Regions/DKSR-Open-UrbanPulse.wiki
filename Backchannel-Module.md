@@ -8,6 +8,7 @@ In order to do this:
 
 1. Create a table in Postgres database called "up_backchannel_setup"
 2. Copy the required admin username and the password hash from the "up_users" table and paste them 
+
 ![up_users table](https://user-images.githubusercontent.com/102658834/202442518-da1c9561-1e2b-4f1b-ae3a-4c743d9afdfa.png)
 
 ![up_backchannel table](https://user-images.githubusercontent.com/102658834/202442546-01cc17db-8f23-4753-8d84-d6b4fd65b917.png)
