@@ -29,10 +29,11 @@ java -Dvertx.hazelcast.config=..\default-cluster.xml -jar target\backchannel-mod
 
 ![image](https://user-images.githubusercontent.com/102675978/203584726-0e664830-bdad-4367-8696-7863d9aa44b6.png)
 
+After the module is run, the module APIs can be accessed at the link below:
 
 **URL** : https://localhost:8181/backchannel/queries
 
-##  **Backchannel Setup**
+
 
 ##  **REST API for Backchannel Use**
 
