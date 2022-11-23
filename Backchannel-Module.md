@@ -19,6 +19,8 @@ In order to do this:
 
 After checking out the module, build the code using maven.
 
+mvn clean install
+
 ![image](https://user-images.githubusercontent.com/102675978/203584132-12bf912b-5457-4f3d-91e1-ffc88529749e.png)
 
 After building the module run the module by using the below command.
@@ -26,11 +28,6 @@ After building the module run the module by using the below command.
 java -Dvertx.hazelcast.config=..\default-cluster.xml -jar target\backchannel-module-11.0.29-SNAPSHOT.jar -conf config.json --cluster -SMinClusterSize=3
 
 ![image](https://user-images.githubusercontent.com/102675978/203584726-0e664830-bdad-4367-8696-7863d9aa44b6.png)
-
-
-
-mvn clean install
-
 
 
 **URL** : https://localhost:8181/backchannel/queries
