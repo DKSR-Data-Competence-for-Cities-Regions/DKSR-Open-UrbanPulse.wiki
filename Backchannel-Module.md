@@ -15,6 +15,26 @@ In order to do this:
 
 3. In case, other user have to be created for Backchannel module, then a separate username and password has to be created for it in "up_users" table. Then an tool like https://bcrypt.online/ with 10 as cost factor can be used to generate the password hash. Or else, code and libraries such as here https://dzone.com/articles/hashing-passwords-in-java-with-bcrypt can be used to generate the hash for the given password- 
 
+##  **Backchannel Module Build and Deploy**
+
+After checking out the module, build the code using maven.
+
+![image](https://user-images.githubusercontent.com/102675978/203584132-12bf912b-5457-4f3d-91e1-ffc88529749e.png)
+
+After building the module run the module by using the below command.
+
+java -Dvertx.hazelcast.config=..\default-cluster.xml -jar target\backchannel-module-11.0.29-SNAPSHOT.jar -conf config.json --cluster -SMinClusterSize=3
+
+![image](https://user-images.githubusercontent.com/102675978/203584726-0e664830-bdad-4367-8696-7863d9aa44b6.png)
+
+
+
+mvn clean install
+
+
+
+**URL** : https://localhost:8181/backchannel/queries
+
 ##  **Backchannel Setup**
 
 ##  **REST API for Backchannel Use**
