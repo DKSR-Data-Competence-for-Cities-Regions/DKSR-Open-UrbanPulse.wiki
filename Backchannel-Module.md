@@ -17,7 +17,7 @@ In order to do this:
 
 ##  **Backchannel Module Build and Deploy**
 
-After checking out the module, build the code using maven.
+After checking out the Backchannel module code using Git or builtin Git tools on IDEs, build and install the code using the below maven command:
 
 mvn clean install
 
