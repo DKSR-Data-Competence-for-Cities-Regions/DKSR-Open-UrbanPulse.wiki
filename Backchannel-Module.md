@@ -1,4 +1,4 @@
-The Backchannel Module of the OUP allows Southbound access to the persisted OUP Data. The data on the peristence layer is stored permanently allowing for historic lookup i.e. lookup of the stored data. For this purpose, the Backchannel module allows authorized users to access this stored data via a REST API.
+The Backchannel Module of the OUP allows Southbound access to the persisted OUP Data. The data on the peristence layer is stored permanently allowing for historic lookup i.e. lookup of the stored data. For this purpose, the Backchannel module allows authorized users to access this stored data via a REST API. In the current version, the module allows to query aggregation functions from stored data. 
 
 ##  **Creating Users for Backchannel Access**
 
