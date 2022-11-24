@@ -1,4 +1,4 @@
-The Backchannel Module of the OUP allows Southbound access to the persisted OUP Data. The data on the peristence layer is stored permanently allowing for historic lookup i.e. lookup of the stored data. For this purpose, the Backchannel module allows authorized users to access this stored data via a REST API. In the current version, the module allows to query aggregation functions from stored data. 
+The Backchannel Module of the OUP allows Southbound access to the persisted OUP Data. The data on the peristence layer is stored permanently allowing for historic lookup i.e. lookup of the stored data. For this purpose, the Backchannel module allows authorized users to access this stored data via a REST API. In the current version, the module allows to query aggregation functions (such as mean , average of field values) from stored data. 
 
 ##  **Creating Users for Backchannel Access**
 
@@ -19,7 +19,7 @@ In order to do this:
 
 After checking out the Backchannel module code using Git or builtin Git tools on IDEs, build and install the code using the below maven command:
 
-mvn clean install
+**mvn clean install**
 
 ![image](https://user-images.githubusercontent.com/102675978/203584132-12bf912b-5457-4f3d-91e1-ffc88529749e.png)
 
