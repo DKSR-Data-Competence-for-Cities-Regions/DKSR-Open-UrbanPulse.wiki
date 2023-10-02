@@ -19,7 +19,9 @@ The OUP is written in JAVA and hence requires experience with working with JAVA 
 
 9. Java IDE like [NetBeans](https://netbeans.apache.org/download/index.html) or [Intellij](https://www.jetbrains.com/idea/download/#section=windows)
 
+10. ElasticSearch 7.10
 
+11. Kibana 7.10
 
 
 
