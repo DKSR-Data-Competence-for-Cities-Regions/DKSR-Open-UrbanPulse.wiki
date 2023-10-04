@@ -15,7 +15,9 @@ To enable often closed heterogeneous data sources to send data to OUP, connector
 ***
 ## Persistence and Event Processing
 
-Events that are pushed into the UrbanPulse interfaces are forwarded to the modules of the processing layer. This layer contains Persistence modules for short term (system cache) and long term storage, and Event Processor modules. The Persistence Module uses [PostgreSQL](https://www.postgresql.org/) storage technology to store the received and processed data using [JDBC](https://docs.oracle.com/javase/8/docs/technotes/guides/jdbc/) Connections. The data and the metadata for the entities involved in the OUP are stored in SQL format(rows and columns) for further retrieval. Further, the [EsperTech](https://www.espertech.com/) Complex Event Processing technology is used for real-time analysis, monitoring and alert dispersion from the incoming events and data. EsperTech uses SQL queries for reading and processing the data streams from the Postgres database.
+Events that are pushed into the UrbanPulse interfaces are forwarded to the modules of the processing layer. This layer contains Persistence modules for short term (system cache) and long term storage, and Event Processor modules. The Persistence Module uses [PostgreSQL](https://www.postgresql.org/) storage technology to store the received and processed metadata using [JDBC](https://docs.oracle.com/javase/8/docs/technotes/guides/jdbc/) Connections. The metadata for the entities involved in the OUP are stored in SQL format(rows and columns) for further retrieval. The long term storage for data or the datawarehousing component is enabled by ElasticSearch which is a NoSQL database technology [ElasticSearch](https://www.elastic.co/). 
+
+Further, the [EsperTech](https://www.espertech.com/) Complex Event Processing technology is used for real-time analysis, monitoring and alert dispersion from the incoming events and data. EsperTech uses SQL queries for reading and processing the data streams from the Postgres database.
 ***
 
 ## Outbound Interface
