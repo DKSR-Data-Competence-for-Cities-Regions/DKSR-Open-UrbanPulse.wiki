@@ -108,8 +108,4 @@ After the module is run, the module APIs can be accessed at the link below:
 {"mean_speed":{"value":30.0},"mean_size":{"value":5.0}}
 ```
 
-***
-Note: The usage of Backchannel Module requires use of ElasticSearch Database as the second level of Persistence which would be published in the next release.
 
-
-***
