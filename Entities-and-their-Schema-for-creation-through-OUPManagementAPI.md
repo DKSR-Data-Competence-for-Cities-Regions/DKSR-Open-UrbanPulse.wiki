@@ -93,7 +93,7 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/statements
       "query": "select * from sampleEventType" // select all fields from the event type created 
 }
 ```
-### Creating the update listeners
+### Creating the update listeners and accessing live streaming data
 
 Update Listeners allow data recorded by the Statements to be exposed through Websockets as streaming data. 
 
@@ -180,6 +180,8 @@ POST request: https://localhost:8181/UrbanPulseManagement/api/permissions
   ]
 }
 ```
+
+Live data being sent by the connectors can be accesses by secure web sockets (WSS) protocol. 
 
 ### Historic Data API 
 
