@@ -4,7 +4,7 @@ Under the link https://localhost:8181/UrbanPulseManagement/docs/ , the OUP provi
 
 ![image](https://user-images.githubusercontent.com/102675978/171006716-3f2f18ca-18a6-4b66-b61e-48fb6e2fc0a9.png)
 
-The website can be accessed using the Username: **Admin** and Password: **Password** 
+The website can be accessed using the Username: **admin** and Password: **adminPw** 
 
 # Module Status
 
