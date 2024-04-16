@@ -108,7 +108,7 @@ To configure the module with elastic search Below configuration need to be updat
 
 
 
-**Default Admin Password** – obviously the default password for a production deployment is not secure. To solve this problem, one can define a new password for the admin user via the APIs.
+**Default Admin Password** – the default username is "admin" and "adminPw". Obviously the default password for a self-deployment is not secure. To solve this problem, one can define a new password for the admin user via the APIs.
 
 **APIs** - https://localhost:8181/UrbanPulseManagement/docs/  is a good place to get info about the existing endpoints of [ui!] UrbanPulse. In addition, the schema of the response or body is also displayed.
 
