@@ -4,7 +4,9 @@ The core services are written in Java and can run on different [virtual] infrast
 
 Below is a diagram depicting the main architectural components of the OUP:
 
-![OUP Core Architectural Components](https://github.com/DKSR-Data-Competence-for-Cities-Regions/Pictures-Repo/blob/c899b88a9bd5613e243641c0592c20361c9267b3/DKSR%20OUP%20Arch%20Basic.png)
+![OUP Core Architectural Components]
+![DKSR OUP Arch Basic](https://github.com/DKSR-Data-Competence-for-Cities-Regions/DKSR-Open-UrbanPulse/assets/102658834/89ada422-da33-4268-adcc-75f28b02d04e)
+)
 
 ###  **Connector Layer**
 
